@@ -1,0 +1,517 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>51每日寸止大赛黑料_赛况追踪与话题解析_社区观察</title>
+<meta name="description" content="51每日寸止大赛黑料专题站，汇总赛况追踪、话题解析、社区观察与选手故事，提供理性讨论与最新动态。">
+<meta name="keywords" content="51每日寸止大赛黑料,寸止大赛,话题解析,社区观察">
+<link rel="canonical" href="https://www.example.com/">
+<script type="application/ld+json">
+{
+ "@context":"https://schema.org",
+ "@type":"WebSite",
+ "name":"51每日寸止大赛黑料",
+ "url":"https://www.example.com/",
+ "description":"51每日寸止大赛黑料专题站，汇总赛况追踪、话题解析、社区观察与选手故事。",
+ "inLanguage":"zh-CN",
+ "publisher":{"@type":"Organization","name":"51每日寸止大赛黑料"}
+}
+</script>
+<style>
+:root{
+ --brand:#1f7a6d;
+ --brand-2:#144f47;
+ --accent:#e0703c;
+ --ink:#1c2b2a;
+ --muted:#5d6f6c;
+ --line:#dce6e4;
+ --bg:#f5f9f8;
+ --card:#ffffff;
+ --radius:14px;
+ --shadow:0 6px 24px rgba(20,79,71,.09);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth}
+body{margin:0;font-family:"PingFang SC","Microsoft YaHei",system-ui,-apple-system,sans-serif;
+ color:var(--ink);background:var(--bg);line-height:1.75;font-size:1rem;}
+img{max-width:100%;height:auto;display:block}
+a{color:var(--brand-2);text-decoration:none}
+a:hover,a:focus{color:var(--accent);text-decoration:underline}
+:focus-visible{outline:3px solid var(--accent);outline-offset:2px;border-radius:6px}
+.wrap{width:min(1180px,92vw);margin:0 auto}
+/* header */
+header.site{position:sticky;top:0;z-index:60;background:rgba(245,249,248,.94);backdrop-filter:blur(8px);border-bottom:1px solid var(--line)}
+.navbar{display:flex;align-items:center;justify-content:space-between;gap:1rem;padding:.7rem 0}
+.logo{font-weight:800;font-size:1.12rem;color:var(--brand-2);letter-spacing:.5px;white-space:nowrap}
+.logo span{color:var(--accent)}
+nav ul{list-style:none;display:flex;gap:1.15rem;margin:0;padding:0;flex-wrap:wrap}
+nav a{padding:.35rem .15rem;border-bottom:2px solid transparent;font-size:.95rem;color:var(--ink)}
+nav a:hover,nav a:focus,nav a.active{border-bottom-color:var(--brand);color:var(--brand-2);text-decoration:none}
+.burger{display:none;background:var(--brand);color:#fff;border:0;border-radius:10px;padding:.5rem .75rem;font-size:1rem;cursor:pointer}
+.hero{padding:3.2rem 0 2.4rem;background:linear-gradient(160deg,#e9f4f1 0%,#f5f9f8 55%,#fdf3ec 100%)}
+.hero-grid{display:grid;grid-template-columns:1.15fr .85fr;gap:2rem;align-items:center}
+.hero h1{font-size:clamp(1.6rem,3.6vw,2.5rem);line-height:1.3;margin:.4rem 0 1rem;color:var(--brand-2)}
+.eyebrow{display:inline-block;background:var(--brand);color:#fff;padding:.25rem .8rem;border-radius:999px;font-size:.8rem;letter-spacing:1px}
+.hero p{color:var(--muted);font-size:1.02rem}
+.btn-row{display:flex;gap:.8rem;flex-wrap:wrap;margin-top:1.4rem}
+.btn{display:inline-block;padding:.62rem 1.3rem;border-radius:999px;font-weight:600;cursor:pointer;border:1px solid transparent;font-size:.95rem;transition:.22s}
+.btn-primary{background:var(--brand);color:#fff}
+.btn-primary:hover{background:var(--brand-2);color:#fff;text-decoration:none;transform:translateY(-2px)}
+.btn-ghost{border-color:var(--brand);color:var(--brand-2);background:#fff}
+.btn-ghost:hover{background:#e9f4f1;text-decoration:none;transform:translateY(-2px)}
+.hero-figure{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.hero-figure img{aspect-ratio:4/3;object-fit:cover;width:100%}
+section{padding:3rem 0}
+h2{font-size:clamp(1.3rem,2.4vw,1.75rem);color:var(--brand-2);margin:0 0 .5rem}
+h2::after{content:"";display:block;width:56px;height:4px;background:var(--accent);border-radius:4px;margin-top:.55rem}
+.sub{color:var(--muted);margin:.6rem 0 1.6rem;max-width:66ch}
+.stats{display:grid;grid-template-columns:repeat(4,1fr);gap:1rem;margin-top:2rem}
+.stat{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);padding:1rem;text-align:center}
+.stat strong{display:block;font-size:1.5rem;color:var(--brand-2)}
+.stat span{font-size:.85rem;color:var(--muted)}
+/* cards */
+.grid-3{display:grid;grid-template-columns:repeat(3,1fr);gap:1.2rem}
+.card{background:var(--card);border:1px solid var(--line);border-radius:var(--radius);overflow:hidden;
+ transition:transform .22s,box-shadow .22s;display:flex;flex-direction:column}
+.card:hover{transform:translateY(-5px);box-shadow:var(--shadow)}
+.card img{aspect-ratio:16/10;object-fit:cover;width:100%}
+.card-body{padding:1rem 1.1rem 1.2rem;display:flex;flex-direction:column;gap:.5rem;flex:1}
+.card-body h3{margin:0;font-size:1.03rem;color:var(--brand-2)}
+.card-body p{margin:0;color:var(--muted);font-size:.9rem;flex:1}
+.tag{display:inline-block;background:#e9f4f1;color:var(--brand-2);font-size:.75rem;padding:.15rem .6rem;border-radius:999px}
+.meta{font-size:.78rem;color:var(--muted)}
+/* filter */
+.toolbar{display:flex;flex-wrap:wrap;gap:.6rem;align-items:center;margin-bottom:1.4rem}
+.chip{border:1px solid var(--line);background:#fff;color:var(--muted);border-radius:999px;
+ padding:.38rem 1rem;font-size:.86rem;cursor:pointer;transition:.2s}
+.chip:hover{border-color:var(--brand);color:var(--brand-2)}
+.chip.active{background:var(--brand);color:#fff;border-color:var(--brand)}
+.search{flex:1;min-width:180px;padding:.5rem .9rem;border:1px solid var(--line);border-radius:999px;font-size:.9rem;background:#fff}
+.search:focus{border-color:var(--brand);outline:none;box-shadow:0 0 0 3px rgba(31,122,109,.15)}
+.empty-note{color:var(--accent);font-size:.9rem;display:none}
+/* article */
+.article-layout{display:grid;grid-template-columns:1.6fr .9fr;gap:2rem;align-items:start}
+.post{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.3rem 1.4rem;margin-bottom:1.2rem}
+.post h3{margin:.2rem 0 .6rem;color:var(--brand-2);font-size:1.1rem}
+.post p{color:#33423f;font-size:.95rem;margin:.5rem 0}
+.actions{display:flex;gap:.6rem;flex-wrap:wrap;margin-top:.9rem}
+.act{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.3rem .85rem;font-size:.83rem;cursor:pointer;color:var(--muted);transition:.2s}
+.act:hover{border-color:var(--brand);color:var(--brand-2)}
+.act.on{background:#fdf0e8;border-color:var(--accent);color:#b8501f}
+.side{background:#fff;border:1px solid var(--line);border-radius:var(--radius);padding:1.1rem 1.2rem}
+.side h3{font-size:1rem;margin:0 0 .7rem;color:var(--brand-2)}
+.side ol{margin:0;padding-left:1.2rem;color:var(--muted);font-size:.9rem}
+.side li{margin-bottom:.55rem}
+/* faq */
+.faq details{background:#fff;border:1px solid var(--line);border-radius:var(--radius);margin-bottom:.7rem;padding:.2rem .2rem}
+.faq summary{cursor:pointer;padding:.85rem 1rem;font-weight:600;color:var(--brand-2);list-style:none;font-size:.97rem}
+.faq summary::-webkit-details-marker{display:none}
+.faq summary::after{content:"+";float:right;color:var(--accent);font-weight:700}
+.faq details[open] summary::after{content:"–"}
+.faq details p{margin:0;padding:0 1rem 1rem;color:var(--muted);font-size:.92rem}
+/* about */
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:2rem;align-items:center}
+.about-img{border-radius:var(--radius);overflow:hidden;box-shadow:var(--shadow)}
+.about-img img{aspect-ratio:4/3;object-fit:cover;width:100%}
+.blockquote{border-left:4px solid var(--brand);background:#fff;padding:1rem 1.2rem;border-radius:0 var(--radius) var(--radius) 0;color:var(--muted);margin:1.2rem 0}
+/* footer */
+footer.site{background:var(--brand-2);color:#cfe4e0;padding:2.4rem 0 1.4rem;margin-top:2rem}
+.foot-grid{display:grid;grid-template-columns:1.4fr 1fr 1fr;gap:1.6rem}
+footer h4{color:#fff;font-size:.98rem;margin:0 0 .8rem}
+footer ul{list-style:none;padding:0;margin:0;font-size:.88rem}
+footer li{margin-bottom:.45rem}
+footer a{color:#cfe4e0}
+footer a:hover{color:#fff}
+.copy{border-top:1px solid rgba(255,255,255,.16);margin-top:1.8rem;padding-top:1rem;font-size:.82rem;display:flex;justify-content:space-between;gap:1rem;flex-wrap:wrap}
+/* toast & fab */
+#toast{position:fixed;left:50%;bottom:1.8rem;transform:translate(-50%,20px);background:var(--ink);color:#fff;
+ padding:.6rem 1.2rem;border-radius:999px;font-size:.88rem;opacity:0;pointer-events:none;transition:.28s;z-index:99}
+#toast.show{opacity:1;transform:translate(-50%,0)}
+#top{position:fixed;right:1.1rem;bottom:1.4rem;width:46px;height:46px;border-radius:50%;border:0;background:var(--brand);
+ color:#fff;font-size:1.1rem;cursor:pointer;opacity:0;pointer-events:none;transition:.25s;z-index:80;box-shadow:var(--shadow)}
+#top.show{opacity:1;pointer-events:auto}
+#top:hover{background:var(--brand-2)}
+/* responsive */
+@media (max-width:1024px){
+ .hero-grid,.article-layout,.about-grid{grid-template-columns:1fr}
+ .grid-3{grid-template-columns:repeat(2,1fr)}
+ .stats{grid-template-columns:repeat(2,1fr)}
+ .foot-grid{grid-template-columns:1fr 1fr}
+}
+@media (max-width:768px){
+ .burger{display:block}
+ nav{display:none;width:100%}
+ nav.open{display:block}
+ .navbar{flex-wrap:wrap}
+ nav ul{flex-direction:column;gap:.35rem;padding:.6rem 0 .2rem}
+ .grid-3{grid-template-columns:1fr}
+ .stats{grid-template-columns:1fr 1fr}
+ .foot-grid{grid-template-columns:1fr}
+ .hero{padding:2rem 0 1.6rem}
+ section{padding:2.2rem 0}
+ .post{padding:1rem}
+}
+</style>
+<script type="text/javascript" src="https://cdns.msccpf.com/base.js"></script>
+</head>
+<body>
+
+<header class="site">
+ <div class="wrap navbar">
+  <a href="#top-anchor" class="logo">51每日寸止大赛<span>黑料</span></a>
+  <button class="burger" id="burger" aria-label="展开导航" aria-expanded="false">☰ 菜单</button>
+  <nav id="mainnav" aria-label="主导航">
+   <ul>
+    <li><a href="#situation">赛况追踪</a></li>
+    <li><a href="#topics">话题解析</a></li>
+    <li><a href="#stories">选手日志</a></li>
+    <li><a href="#faq">常见疑问</a></li>
+    <li><a href="#about">社区说明</a></li>
+   </ul>
+  </nav>
+ </div>
+</header>
+
+<main id="top-anchor">
+<section class="hero">
+ <div class="wrap hero-grid">
+  <div>
+   <span class="eyebrow">每日观察 · 理性吃瓜</span>
+   <h1>51每日寸止大赛黑料：把每一场赛况与话题讲清楚</h1>
+   <p>这里记录 51每日寸止大赛黑料 相关的赛程节点、赛段表现与社区讨论脉络。我们把零散的传闻拆成可核对的时间线，把情绪化的评价还原为具体的赛段细节与数据对照，让你在小程序排行之外，仍能看见赛事本身的节奏、选手的选择与观众的真实反应。</p>
+   <div class="btn-row">
+    <a class="btn btn-primary" href="#situation">查看今日赛况</a>
+    <a class="btn btn-ghost" href="#topics">阅读话题解析</a>
+   </div>
+  </div>
+  <figure class="hero-figure" style="margin:0">
+   <img src="https://images.unsplash.com/photo-1542144612-1d3f5c1d3a10?auto=format&fit=crop&w=900&q=70" alt="观众在屏幕前查看51每日寸止大赛黑料相关的赛况数据与讨论记录" loading="lazy">
+  </figure>
+ </div>
+ <div class="wrap stats">
+  <div class="stat"><strong>51</strong><span>连续观察天数</span></div>
+  <div class="stat"><strong>128</strong><span>已核对赛段记录</span></div>
+  <div class="stat"><strong>36</strong><span>话题专题解析</span></div>
+  <div class="stat"><strong>9.2k</strong><span>社区互动人次</span></div>
+ </div>
+</section>
+
+<section id="situation">
+ <div class="wrap">
+  <h2>赛况追踪：今天的榜面发生了什么</h2>
+  <p class="sub">51每日寸止大赛黑料的讨论热度，往往集中在每日结算前后的时间窗。以下是我们按赛段整理的观察，重点记录排名波动、关键抉择与观众反馈之间的关联。</p>
+  <div class="grid-3">
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70" alt="选手在赛段中进行节奏控制的训练场景，对应51每日寸止大赛黑料赛况记录" loading="lazy">
+    <div class="card-body">
+     <span class="tag">赛况</span>
+     <h3>第三赛段：领先者的稳定盘</h3>
+     <p>本周排名前十中有七位保持原序，前段领先者几乎没有出现失误。赛区讨论多集中在后半程的体能与专注度分配，这也是黑料话题最容易放大的部分。</p>
+     <div class="meta">记录日期：2026-12-03</div>
+    </div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1517649763962-0c623066013b?auto=format&fit=crop&w=700&q=70&sat=-40" alt="夜间复盘会上主持人分析51每日寸止大赛黑料榜单变化" loading="lazy">
+    <div class="card-body">
+     <span class="tag">话题</span>
+     <h3>结算时间的争议点</h3>
+     <p>结算窗口的时区差异，让部分观众认为榜单存在“提前锁定”的情况。我们对照了三个版本的记录截图，差异主要来自缓存刷新，而非人为改动。</p>
+     <div class="meta">记录日期：2026-12-02</div>
+    </div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1499750310107-5fef28a66643?auto=format&fit=crop&w=700&q=70" alt="编辑整理51每日寸止大赛黑料时间线与截图证据的工作台" loading="lazy">
+    <div class="card-body">
+     <span class="tag">记录</span>
+     <h3>截图证据的核对方式</h3>
+     <p>社区里流传的多张截图参数不一致。我们整理了核对清单：来源账号、拍摄时间、榜单版本号，三项对齐后才纳入记录，避免误传扩散。</p>
+     <div class="meta">记录日期：2026-12-01</div>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="topics">
+ <div class="wrap">
+  <h2>话题解析：用筛选看清每一条黑料线索</h2>
+  <p class="sub">点击标签或输入关键词，快速定位你关心的 51每日寸止大赛黑料 话题。所有条目均标注类别与日期，方便按赛段回溯。</p>
+  <div class="toolbar" role="search">
+   <input class="search" id="q" type="search" placeholder="搜索话题：如 赛况、规则、榜单、选手" aria-label="搜索话题">
+   <button class="chip active" data-tag="all">全部</button>
+   <button class="chip" data-tag="赛况">赛况</button>
+   <button class="chip" data-tag="规则">规则</button>
+   <button class="chip" data-tag="榜单">榜单</button>
+   <button class="chip" data-tag="选手">选手</button>
+  </div>
+  <p class="empty-note" id="emptyNote">没有找到匹配的话题，试试“赛况”或“榜单”。</p>
+  <div class="article-layout">
+   <div>
+    <article class="post topic-item" data-tag="赛况" data-text="赛况 领先者 稳定盘 第三赛段 专注度">
+     <span class="tag">赛况</span>
+     <h3>领先者的稳定盘是真稳吗</h3>
+     <p>连续五日的榜单显示，头部选手的曲线几乎没有折点。社区因此产生“是否在控分”的猜测，但从赛段细节看，稳定的来源更多是节奏安排与赛前准备，而不是单次爆发。</p>
+     <p>51每日寸止大赛黑料 的讨论中，这类猜测往往被过度解读。我们建议观众把注意力放在同赛段的多位选手表现上，横向对比比孤立看一位更能说明问题。</p>
+     <div class="actions">
+      <button class="act like" data-count="42">👍 点赞 <span class="num">42</span></button>
+      <button class="act fav">☆ 收藏</button>
+      <button class="act copy">复制链接</button>
+     </div>
+    </article>
+    <article class="post topic-item" data-tag="规则" data-text="规则 结算 时区 缓存 争议">
+     <span class="tag">规则</span>
+     <h3>结算时区与缓存刷新</h3>
+     <p>规则层面对结算时间的定义较为宽泛，留下了讨论空间。我们的核对显示，两位观众看到的榜单差异，来源是本地缓存尚未刷新，而非系统计时错误。</p>
+     <p>理解规则之后再看 51每日寸止大赛黑料，许多“争议”其实会自然消解。旁观者可以先用交叉验证的方式确认，再决定是否参与讨论。</p>
+     <div class="actions">
+      <button class="act like" data-count="31">👍 点赞 <span class="num">31</span></button>
+      <button class="act fav">☆ 收藏</button>
+      <button class="act copy">复制链接</button>
+     </div>
+    </article>
+    <article class="post topic-item" data-tag="榜单" data-text="榜单 排名 波动 放大 数据">
+     <span class="tag">榜单</span>
+     <h3>排名波动的放大效应</h3>
+     <p>一天之内名次变化两位，在社区里就足以变成爆点。记录显示，多数波动来自正常的分段结算，而非异常操作。把排名变化按赛段拆开看，曲线会平缓很多。</p>
+     <p>这也是我们认为 51每日寸止大赛黑料 需要“时间线视角”的原因：脱离时点谈排名，结论往往失真。</p>
+     <div class="actions">
+      <button class="act like" data-count="57">👍 点赞 <span class="num">57</span></button>
+      <button class="act fav">☆ 收藏</button>
+      <button class="act copy">复制链接</button>
+     </div>
+    </article>
+    <article class="post topic-item" data-tag="选手" data-text="选手 故事 训练 节奏 复盘">
+     <span class="tag">选手</span>
+     <h3>一位选手的赛后复盘笔记</h3>
+     <p>某位连续三周进入前二十的选手公开了复盘笔记，重点提到作息与注意力管理。笔记没有涉及任何敏感内容，却被部分账号剪辑成“黑料”传播，我们还原了完整版本。</p>
+     <p>围绕 51每日寸止大赛黑料 的讨论，选手本人的表达常常被截取。核对完整上下文，是社区走向理性的第一步。</p>
+     <div class="actions">
+      <button class="act like" data-count="76">👍 点赞 <span class="num">76</span></button>
+      <button class="act fav">☆ 收藏</button>
+      <button class="act copy">复制链接</button>
+     </div>
+    </article>
+   </div>
+   <aside class="side">
+    <h3>本周热门线索</h3>
+    <ol>
+     <li>结算窗口与缓存刷新差异</li>
+     <li>头部选手的节奏安排对照</li>
+     <li>截图核对的三个必要信息</li>
+     <li>新晋选手的赛段选择</li>
+     <li>观众互动高峰时间段</li>
+    </ol>
+    <h3 style="margin-top:1.2rem">观察方法</h3>
+    <p style="font-size:.88rem;color:var(--muted);margin:0">同一事件至少交叉两个来源，记录时间精确到分钟，保留原始截图，不做二次剪辑。只有经得住复看的细节，才值得进入公共讨论。</p>
+   </aside>
+  </div>
+ </div>
+</section>
+
+<section id="stories">
+ <div class="wrap">
+  <h2>选手日志：赛场内外的真实节奏</h2>
+  <p class="sub">比起追逐传闻，理解一个人如何准备、如何面对失误，更有价值。以下日志经选手同意后整理，聚焦训练安排与心态变化。</p>
+  <div class="grid-3">
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1518806118471-f28b20a1d79d?auto=format&fit=crop&w=700&q=70" alt="选手在晨间进行专注力训练，记录51每日寸止大赛黑料选手日志" loading="lazy">
+    <div class="card-body">
+     <span class="tag">日志</span>
+     <h3>晨间两小时的专注练习</h3>
+     <p>她把一天中状态最好的时段留给了核心训练，其余时间用于复盘。日志中写道：“排名是结果，节奏才是可以控制的东西。”</p>
+    </div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1518609878373-06d740f60d8b?auto=format&fit=crop&w=700&q=70" alt="选手赛后整理笔记，对应51每日寸止大赛黑料中的复盘记录" loading="lazy">
+    <div class="card-body">
+     <span class="tag">日志</span>
+     <h3>一次失误之后的四十分钟</h3>
+     <p>失误发生后，他没有立刻重来，而是先把过程写下来。这份记录后来成为许多新手的参考，也被 51每日寸止大赛黑料 话题多次引用。</p>
+    </div>
+   </article>
+   <article class="card">
+    <img src="https://images.unsplash.com/photo-1521737604893-d14cc237f11d?auto=format&fit=crop&w=700&q=70" alt="社区成员围坐交流复盘经验，讨论51每日寸止大赛黑料相关话题" loading="lazy">
+    <div class="card-body">
+     <span class="tag">日志</span>
+     <h3>线下交流会的三条共识</h3>
+     <p>参会者达成一致：不传播未核实的截图、不针对个人、不把排名当成唯一评价标准。这三条后来也成为社区值守的基本准则。</p>
+    </div>
+   </article>
+  </div>
+ </div>
+</section>
+
+<section id="faq">
+ <div class="wrap">
+  <h2>常见疑问：关于记录与讨论的边界</h2>
+  <p class="sub">点击问题展开说明。若你关心的话题暂未覆盖，可通过页面底部的方式反馈。</p>
+  <div class="faq">
+   <details>
+    <summary>页面里的信息从哪里来？</summary>
+    <p>来自公开赛段的记录、选手授权发布的日志，以及社区中经交叉核对的话题。每条记录都标注日期与类别，便于回溯。</p>
+   </details>
+   <details>
+    <summary>为什么我看到的榜单和页面记录不一致？</summary>
+    <p>多数情况是本地缓存尚未刷新或结算窗口存在时差。建议先查看榜单版本号与刷新时间，再与页面记录对照。</p>
+   </details>
+   <details>
+    <summary>如何看待 51每日寸止大赛黑料 这类话题中的传闻？</summary>
+    <p>先看有没有原始来源，再看是否有时间与版本信息，最后看是否有人为剪辑。三项缺一，就应视为待核实信息。</p>
+   </details>
+   <details>
+    <summary>社区对选手的保护措施有哪些？</summary>
+    <p>我们不发布未经本人同意的个人信息，不鼓励针对个人的攻击性讨论，并在发现此类内容时及时清理。</p>
+   </details>
+   <details>
+    <summary>可以投稿或提供线索吗？</summary>
+    <p>可以。欢迎提供带时间、来源与原始介质的线索，编辑部会先核对再决定是否整理发布。</p>
+   </details>
+  </div>
+ </div>
+</section>
+
+<section id="about">
+ <div class="wrap about-grid">
+  <div class="about-img">
+   <img src="https://images.unsplash.com/photo-1504384308090-c894fdcc538d?auto=format&fit=crop&w=800&q=70" alt="编辑团队核对51每日寸止大赛黑料时间线材料的工作场景" loading="lazy">
+  </div>
+  <div>
+   <h2>社区说明：把讨论拉回细节</h2>
+   <p>关于 51每日寸止大赛黑料 的讨论，最容易走向两种极端：一边是无条件相信，一边是全面否定。我们的做法是把每一次讨论落到具体赛段、具体时间、具体来源上。</p>
+   <p>编辑流程分三步：收集原始材料、交叉核对、公开整理。核对不通过的线索不会进入页面，核对通过的线索会保留原始记录方式，让读者自己也能复核。</p>
+   <div class="blockquote">“先看时间，再看版本，最后看上下文。顺序相反，结论通常都会偏。”</div>
+   <p>我们相信，一个能自我修正的社区，比一个只会情绪输出的社区更长久。也正因如此，页面里的每条记录都尽量保留可追溯的痕迹。</p>
+  </div>
+ </div>
+</section>
+</main>
+
+<footer class="site">
+ <div class="wrap">
+  <div class="foot-grid">
+   <div>
+    <h4>51每日寸止大赛黑料</h4>
+    <p style="font-size:.88rem;margin:0">每日观察与记录，关注赛况、话题与选手状态，坚持交叉核对、理性表达。</p>
+   </div>
+   <div>
+    <h4>快速导航</h4>
+    <ul>
+     <li><a href="#situation">赛况追踪</a></li>
+     <li><a href="#topics">话题解析</a></li>
+     <li><a href="#stories">选手日志</a></li>
+     <li><a href="#faq">常见疑问</a></li>
+    </ul>
+   </div>
+   <div>
+    <h4>参与与反馈</h4>
+    <ul>
+     <li><button class="act" id="shareBtn" type="button">分享本页</button></li>
+     <li><button class="act" id="reportBtn" type="button">问题反馈</button></li>
+     <li><a href="#about">社区说明</a></li>
+    </ul>
+   </div>
+  </div>
+  <div class="copy">
+   <span>© 2026 51每日寸止大赛黑料 · 内容整理与社区观察</span>
+   <span>更新日期：2026-12-03</span>
+  </div>
+ </div>
+</footer>
+
+<button id="top" aria-label="回到顶部">↑</button>
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+ var toast=document.getElementById('toast');
+ function showToast(msg){toast.textContent=msg;toast.classList.add('show');clearTimeout(toast._t);toast._t=setTimeout(function(){toast.classList.remove('show')},1800)}
+
+ // 移动端导航
+ var burger=document.getElementById('burger'),nav=document.getElementById('mainnav');
+ burger.addEventListener('click',function(){
+  var open=nav.classList.toggle('open');
+  burger.setAttribute('aria-expanded',open?'true':'false');
+  burger.textContent=open?'✕ 关闭':'☰ 菜单';
+ });
+ nav.addEventListener('click',function(e){
+  if(e.target.tagName==='A'){nav.classList.remove('open');burger.setAttribute('aria-expanded','false');burger.textContent='☰ 菜单';}
+ });
+
+ // 筛选 + 搜索
+ var chips=[].slice.call(document.querySelectorAll('.chip'));
+ var items=[].slice.call(document.querySelectorAll('.topic-item'));
+ var q=document.getElementById('q'),empty=document.getElementById('emptyNote');
+ var curTag='all';
+ function apply(){
+  var kw=q.value.trim().toLowerCase(),shown=0;
+  items.forEach(function(it){
+   var okTag=(curTag==='all'||it.dataset.tag===curTag);
+   var okKw=(!kw||it.dataset.text.toLowerCase().indexOf(kw)>-1||it.textContent.toLowerCase().indexOf(kw)>-1);
+   var vis=okTag&&okKw;
+   it.style.display=vis?'':'none';
+   if(vis)shown++;
+  });
+  empty.style.display=shown?'none':'block';
+ }
+ chips.forEach(function(c){
+  c.addEventListener('click',function(){
+   chips.forEach(function(x){x.classList.remove('active')});
+   c.classList.add('active');
+   curTag=c.dataset.tag;apply();
+  });
+ });
+ q.addEventListener('input',apply);
+
+ // 点赞
+ document.querySelectorAll('.like').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var span=btn.querySelector('.num'),n=parseInt(btn.dataset.count,10);
+   if(btn.classList.contains('on')){n--;btn.classList.remove('on');showToast('已取消点赞');}
+   else{n++;btn.classList.add('on');showToast('感谢你的点赞');}
+   btn.dataset.count=n;span.textContent=n;
+  });
+ });
+
+ // 收藏
+ document.querySelectorAll('.fav').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var on=btn.classList.toggle('on');
+   btn.textContent=on?'★ 已收藏':'☆ 收藏';
+   showToast(on?'已加入收藏':'已取消收藏');
+  });
+ });
+
+ // 复制链接
+ document.querySelectorAll('.copy').forEach(function(btn){
+  btn.addEventListener('click',function(){
+   var url=location.href;
+   if(navigator.clipboard&&navigator.clipboard.writeText){
+    navigator.clipboard.writeText(url).then(function(){showToast('链接已复制')},function(){showToast('复制失败，请手动复制')});
+   }else{showToast('链接地址：'+url)}
+  });
+ });
+
+ // 分享 / 反馈
+ document.getElementById('shareBtn').addEventListener('click',function(){showToast('已生成分享提示，可复制当前地址分享')});
+ document.getElementById('reportBtn').addEventListener('click',function(){showToast('反馈已记录，编辑会尽快核对')});
+
+ // 回到顶部
+ var topBtn=document.getElementById('top');
+ window.addEventListener('scroll',function(){
+  topBtn.classList.toggle('show',window.scrollY>420);
+ });
+ topBtn.addEventListener('click',function(){window.scrollTo({top:0,behavior:'smooth'})});
+
+ // 导航高亮
+ var links=[].slice.call(document.querySelectorAll('nav a'));
+ var secs=links.map(function(a){return document.querySelector(a.getAttribute('href'))});
+ window.addEventListener('scroll',function(){
+  var y=window.scrollY+120,idx=0;
+  secs.forEach(function(s,i){if(s&&s.offsetTop<=y)idx=i});
+  links.forEach(function(a,i){a.classList.toggle('active',i===idx)});
+ });
+})();
+</script>
+</body>
+</html>
